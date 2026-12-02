@@ -4,7 +4,7 @@ description: Architecture overview of the claude-sdlc plugin — manifest, agent
 type: project
 ---
 
-The claude-sdlc plugin at C:\plan2sdlc is a full SDLC governance plugin for Claude Code.
+The claude-sdlc plugin at C:\plan2\sdlc is a full SDLC governance plugin for Claude Code.
 
 **Why:** This is the core project being developed — all architecture decisions should align with this understanding.
 
